@@ -1,0 +1,10 @@
+RIP-4 BUILD — mutation checks on scratch copies (PYTHONPATH=src), tests/test_rip4_a9_score.py, 2026-12-01
+m1 B-1 divisor -> max(sd, 1e-12)                    : 1 failed, 40 passed  (caught)
+m2 sign change counts zero (<= 0)                   : 1 failed, 40 passed  (caught)
+m3 H4-1 maximum not recomputed per replicate        : 1 failed, 40 passed  (caught)
+m4 outcome: CONFIRMED if H4-1 holds in any world     : 2 failed, 39 passed  (caught)
+m5 A9 missing from the entry list                   : 3 failed, 38 passed  (caught)
+m6 ddof = 1 in the standardisation                  : 1 failed, 40 passed  (caught)
+m7 within-class covariance divided by N, not N - K  : 1 failed, 40 passed  (caught)
+m8 utility: any world instead of both               : 6 failed, 35 passed  (caught)
+Unmutated: 41 passed.
