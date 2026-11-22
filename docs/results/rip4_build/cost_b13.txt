@@ -1,0 +1,14 @@
+RIP-4 B13 cost, measured 2026-12-01 in Claude's Linux workspace (2 cores, one process, OMP/OPENBLAS/MKL = 1).
+MEASURED
+- One full-size series-attacker call (rip4_attack.predict, without A5), M2w2, W2, g16, 80 test families
+  (base 6453 hold-out), development sets at design size (E1 x4, A9 2000 per class): 673.8 s.
+- Unit costs (200 series, base 6451): generation W1 0.97 ms / W2 2.36 ms; rip3.summary 2.6 / 2.0 ms;
+  reid.features 2.1 / 1.6 ms; A9 family_vector 0.5 / 0.4 ms. A3 match: 1.09 s for 1600 dev x 40 test.
+- Utility (C1): truth 8.46 s/pair (W1), 2.75 s/pair (W2); utility_job 0.009 s/pair per candidate.
+ESTIMATED FROM THE ABOVE (not measured as a whole)
+- One sandbox run (one candidate x one world, three scenarios, with A5): about 35-45 min
+  (S-ind adds A3: 32000 dev x 400 test pairs, about 4 min). Four runs, in sequence: about 2.5-3 h.
+- Utility: 400 pairs per world -> truth about 56 min (W1) + 18 min (W2).
+- Total RUN on this class of machine: about 4 h in one process. The founder's VM (4 vCPU) is not measured;
+  RIP-3 runs on his computer were slower per job than this estimate assumes (confirm: 5.4 h wall for 6 jobs).
+- Pre-flight in the VM: full suite (about 40 min, includes the 8-min rehearsal) + isolation tests.

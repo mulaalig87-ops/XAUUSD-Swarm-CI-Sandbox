@@ -1,0 +1,126 @@
+{
+ "bases": {
+  "calibration": 6111,
+  "holdout": 6112
+ },
+ "c": {
+  "uact_W2": 1.0207989278476637,
+  "uevent_rank_W1": 1.4086721174891808,
+  "uevent_rank_W2": 3.2004783440343627
+ },
+ "classes": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ]
+ ],
+ "code_commit": "b3df96264811c6a418196fec1c699a77f0af820b",
+ "code_sha256": "bae9b230722d1b06f45b4dca6be7f7d96aaf7e0c7e45972b342896408c962bfe",
+ "created_utc": "2026-11-30T07:07:37Z",
+ "design": "docs/research/RIP3_DESIGN_v0.6.md",
+ "design_sha256": "6e0008752f2a58d5c03f4fc8485a00bea00e8518b62c49b516e0acd0bd2b9671",
+ "holdout": {
+  "base": 6112,
+  "intervals": {
+   "uact_W2": [
+    0.0437,
+    0.0572
+   ],
+   "uevent_rank_W1": [
+    0.0644,
+    0.0804
+   ],
+   "uevent_rank_W2": [
+    0.0644,
+    0.0804
+   ]
+  },
+  "pass": true,
+  "rates": {
+   "uact_W2": 0.05525,
+   "uevent_rank_W1": 0.0735,
+   "uevent_rank_W2": 0.0685
+  }
+ },
+ "n": 512,
+ "numpy": "2.5.3",
+ "paths_per_world": {
+  "W1": 4000,
+  "W2": 4000
+ },
+ "per_class": 250,
+ "python": "3.13.18",
+ "quantiles": {
+  "uact_W2": 0.95,
+  "uevent_rank": 0.928
+ },
+ "roles": {
+  "W1": "w1cal",
+  "W2": "w2cal"
+ },
+ "version": "rip3-w2cal-v1",
+ "worlds": [
+  "W1",
+  "W2"
+ ]
+}

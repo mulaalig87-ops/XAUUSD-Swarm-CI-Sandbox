@@ -1,0 +1,6 @@
+sss                                                                      [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_rip3.py:218: could not import 'sklearn.covariance': No module named 'sklearn'
+SKIPPED [1] tests/test_rip3.py:309: could not import 'scipy.stats': No module named 'scipy'
+SKIPPED [1] tests/test_rip3.py:330: could not import 'scipy.special': No module named 'scipy'
+3 skipped, 67 deselected in 0.39s
